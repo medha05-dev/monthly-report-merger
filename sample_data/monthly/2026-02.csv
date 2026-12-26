@@ -1,0 +1,12 @@
+order_id,date,customer,product,quantity,unit_price,region
+2013,2026-02-03,Corner Shop,Widget A,5,250,East
+2014,05/02/2026,Acme Traders,Widget B,3,300,North
+2015,2026-02-08,Delta Mart,Gadget X,2,1200,South
+2016,10-02-2026,Metro Retail,Widget A,4,250,West
+2017,2026/02/12,Blue Stores,Widget B,2,300,North
+2018,14/02/2026,Acme Traders,Widget A,6,250,South
+2019,2026-02-17,Corner Shop,Gadget X,1,1200,East
+2020,19-02-2026,Delta Mart,Widget B,3,300,West
+2021,2026-02-21,Metro Retail,Widget A,3,250,North
+2022,24/02/2026,Blue Stores,Widget B,4,300,South
+2023,2026-02-26,Acme Traders,Widget A,2,250,West

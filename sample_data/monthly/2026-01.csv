@@ -1,0 +1,13 @@
+order_id,date,customer,product,quantity,unit_price,region
+2001,2026-01-05,Acme Traders,Widget A,4,250,North
+2002,07/01/2026,Blue Stores,Widget B,3,300,South
+2003,2026-01-10,Corner Shop,Gadget X,1,1200,East
+2004,12-01-2026,Delta Mart,Widget A,6,250,West
+2005,2026/01/15,Acme Traders,Widget B,2,300,North
+2006,18/01/2026,Metro Retail,Widget A,5,250,South
+2007,2026-01-20,Blue Stores,Gadget X,2,1200,West
+2008,22-01-2026,Corner Shop,Widget B,4,300,North
+2009,2026-01-24,Delta Mart,Widget A,3,250,East
+2010,25/01/2026,Metro Retail,Widget B,2,300,South
+2011,2026-01-28,Acme Traders,Gadget X,1,1200,North
+2012,30-01-2026,Blue Stores,Widget A,4,₹250,West

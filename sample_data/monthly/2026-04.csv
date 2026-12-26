@@ -1,0 +1,6 @@
+order_id,date,customer,product,quantity,unit_price,region
+2037,2026-04-04,Acme Traders,Widget A,2,250,North
+2038,08/04/2026,Blue Stores,Widget B,1,300,South
+2039,2026-04-12,Corner Shop,Widget A,3,250,East
+2040,17-04-2026,Delta Mart,widget b,2,300,West
+2041,2026/04/24,Metro Retail,Widget A,1,250,North
